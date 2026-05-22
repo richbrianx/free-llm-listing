@@ -1,0 +1,48 @@
+name: Build & Validate
+
+on:
+  pull_request:
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - ".github/workflows/**"
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "scripts/**"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate JSON schema
+        run: python scripts/validate.py
+
+      - name: Build README (EN + ID)
+        run: python scripts/build_readme.py
+
+      - name: Build model matrix
+        run: python scripts/build_matrix.py
+
+      - name: Commit regenerated docs
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.id.md docs/model-matrix.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: regenerate docs from providers.json"
+            git push
+          else
+            echo "No changes to commit"
+          fi
