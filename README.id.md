@@ -2,7 +2,7 @@
 
 Direktori penyedia API LLM yang menawarkan akses tier gratis, kurasi dan auto-update. Sumber data: [`data/providers.json`](data/providers.json).
 
-**22** provider aktif · **131** model gratis · update terakhir **2026-05-20** UTC
+**22** provider aktif · **131** model gratis · update terakhir **2026-05-22** UTC
 
 → Lihat [Matrix Cakupan Model](docs/model-matrix.md) untuk pencarian model lintas provider.
 

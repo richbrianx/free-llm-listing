@@ -2,7 +2,7 @@
 
 A curated, auto-updated directory of LLM API providers offering free tier access. Single source of truth: [`data/providers.json`](data/providers.json).
 
-**22** active providers · **131** free models · last updated **2026-05-20** UTC
+**22** active providers · **131** free models · last updated **2026-05-22** UTC
 
 → See [Model Coverage Matrix](docs/model-matrix.md) for cross-provider model lookup.
 

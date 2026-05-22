@@ -1,6 +1,6 @@
 # Model Coverage Matrix
 
-_Cross-provider lookup: which model is available where, sorted by coverage. Auto-generated from `data/providers.json` on 2026-05-20._
+_Cross-provider lookup: which model is available where, sorted by coverage. Auto-generated from `data/providers.json` on 2026-05-22._
 
 [← Back to README](../README.md) · [Bahasa Indonesia](../README.id.md)
 
