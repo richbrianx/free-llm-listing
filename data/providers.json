@@ -20,15 +20,61 @@
       "notes": "Per-model limits vary; example: Llama 3.1 8B = 14,400 RPD / 6k TPM, Llama 3.3 70B = 1,000 RPD / 12k TPM"
     },
     "models": [
-      {"id": "llama-3.1-8b-instant", "context": 128000, "free": true, "family": "llama"},
-      {"id": "llama-3.3-70b-versatile", "context": 128000, "free": true, "family": "llama"},
-      {"id": "meta-llama/llama-4-scout-17b-16e-instruct", "context": 131072, "free": true, "family": "llama"},
-      {"id": "openai/gpt-oss-120b", "context": 131072, "free": true, "family": "gpt-oss"},
-      {"id": "openai/gpt-oss-20b", "context": 131072, "free": true, "family": "gpt-oss"},
-      {"id": "qwen/qwen3-32b", "context": 131072, "free": true, "family": "qwen"},
-      {"id": "groq/compound", "context": 131072, "free": true, "family": "groq-compound"},
-      {"id": "whisper-large-v3-turbo", "context": null, "free": true, "family": "whisper", "notes": "Audio transcription"},
-      {"id": "allam-2-7b", "context": 4096, "free": true, "family": "allam"}
+      {
+        "id": "llama-3.1-8b-instant",
+        "context": 128000,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "llama-3.3-70b-versatile",
+        "context": 128000,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "meta-llama/llama-4-scout-17b-16e-instruct",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "openai/gpt-oss-120b",
+        "context": 131072,
+        "free": true,
+        "family": "gpt-oss"
+      },
+      {
+        "id": "openai/gpt-oss-20b",
+        "context": 131072,
+        "free": true,
+        "family": "gpt-oss"
+      },
+      {
+        "id": "qwen/qwen3-32b",
+        "context": 131072,
+        "free": true,
+        "family": "qwen"
+      },
+      {
+        "id": "groq/compound",
+        "context": 131072,
+        "free": true,
+        "family": "groq-compound"
+      },
+      {
+        "id": "whisper-large-v3-turbo",
+        "context": null,
+        "free": true,
+        "family": "whisper",
+        "notes": "Audio transcription"
+      },
+      {
+        "id": "allam-2-7b",
+        "context": 4096,
+        "free": true,
+        "family": "allam"
+      }
     ],
     "signup_steps": [
       "Go to console.groq.com",
@@ -36,10 +82,18 @@
       "Navigate to API Keys → Create API Key",
       "Name the key, copy and save"
     ],
-    "caveats": ["Per-model rate limits", "No card required"],
+    "caveats": [
+      "Per-model rate limits",
+      "No card required"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["fast-inference", "no-card", "open-source", "free-forever"]
+    "tags": [
+      "fast-inference",
+      "no-card",
+      "open-source",
+      "free-forever"
+    ]
   },
   {
     "id": "google-ai-studio",
@@ -62,14 +116,56 @@
       "notes": "Per-model limits; Gemini 3.1 Flash-Lite has 500 RPD / 15 RPM, Gemini 3 Flash has 20 RPD / 5 RPM, Gemma 3 has 14,400 RPD / 30 RPM"
     },
     "models": [
-      {"id": "gemini-3-flash", "context": 1000000, "free": true, "family": "gemini", "notes": "20 RPD"},
-      {"id": "gemini-3.1-flash-lite", "context": 1000000, "free": true, "family": "gemini", "notes": "500 RPD"},
-      {"id": "gemini-2.5-flash", "context": 1000000, "free": true, "family": "gemini"},
-      {"id": "gemini-2.5-flash-lite", "context": 1000000, "free": true, "family": "gemini"},
-      {"id": "gemma-3-27b-it", "context": 128000, "free": true, "family": "gemma"},
-      {"id": "gemma-3-12b-it", "context": 128000, "free": true, "family": "gemma"},
-      {"id": "gemma-3-4b-it", "context": 128000, "free": true, "family": "gemma"},
-      {"id": "gemma-3-1b-it", "context": 32000, "free": true, "family": "gemma"}
+      {
+        "id": "gemini-3-flash",
+        "context": 1000000,
+        "free": true,
+        "family": "gemini",
+        "notes": "20 RPD"
+      },
+      {
+        "id": "gemini-3.1-flash-lite",
+        "context": 1000000,
+        "free": true,
+        "family": "gemini",
+        "notes": "500 RPD"
+      },
+      {
+        "id": "gemini-2.5-flash",
+        "context": 1000000,
+        "free": true,
+        "family": "gemini"
+      },
+      {
+        "id": "gemini-2.5-flash-lite",
+        "context": 1000000,
+        "free": true,
+        "family": "gemini"
+      },
+      {
+        "id": "gemma-3-27b-it",
+        "context": 128000,
+        "free": true,
+        "family": "gemma"
+      },
+      {
+        "id": "gemma-3-12b-it",
+        "context": 128000,
+        "free": true,
+        "family": "gemma"
+      },
+      {
+        "id": "gemma-3-4b-it",
+        "context": 128000,
+        "free": true,
+        "family": "gemma"
+      },
+      {
+        "id": "gemma-3-1b-it",
+        "context": 32000,
+        "free": true,
+        "family": "gemma"
+      }
     ],
     "signup_steps": [
       "Go to aistudio.google.com",
@@ -77,10 +173,19 @@
       "Click Get API Key in left nav",
       "Create API key in new or existing project"
     ],
-    "caveats": ["Data used for training when used outside UK/CH/EEA/EU", "Strict per-model RPD on Gemini 3 Flash"],
+    "caveats": [
+      "Data used for training when used outside UK/CH/EEA/EU",
+      "Strict per-model RPD on Gemini 3 Flash"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["gemini", "long-context", "no-card", "free-forever", "multimodal"]
+    "tags": [
+      "gemini",
+      "long-context",
+      "no-card",
+      "free-forever",
+      "multimodal"
+    ]
   },
   {
     "id": "openrouter",
@@ -103,19 +208,84 @@
       "notes": "50 RPD shared across all :free models; bumped to 1,000 RPD after $10 lifetime topup"
     },
     "models": [
-      {"id": "nousresearch/hermes-3-llama-3.1-405b:free", "context": 131072, "free": true, "family": "hermes"},
-      {"id": "meta-llama/llama-3.3-70b-instruct:free", "context": 131072, "free": true, "family": "llama"},
-      {"id": "meta-llama/llama-3.2-3b-instruct:free", "context": 131072, "free": true, "family": "llama"},
-      {"id": "deepseek/deepseek-v4-flash:free", "context": 128000, "free": true, "family": "deepseek"},
-      {"id": "google/gemma-4-26b-a4b-it:free", "context": 128000, "free": true, "family": "gemma"},
-      {"id": "google/gemma-4-31b-it:free", "context": 128000, "free": true, "family": "gemma"},
-      {"id": "qwen/qwen3-coder:free", "context": 262144, "free": true, "family": "qwen"},
-      {"id": "qwen/qwen3-next-80b-a3b-instruct:free", "context": 262144, "free": true, "family": "qwen"},
-      {"id": "openai/gpt-oss-120b:free", "context": 131072, "free": true, "family": "gpt-oss"},
-      {"id": "openai/gpt-oss-20b:free", "context": 131072, "free": true, "family": "gpt-oss"},
-      {"id": "z-ai/glm-4.5-air:free", "context": 128000, "free": true, "family": "glm"},
-      {"id": "minimax/minimax-m2.5:free", "context": 200000, "free": true, "family": "minimax"},
-      {"id": "nvidia/nemotron-3-super-120b-a12b:free", "context": 128000, "free": true, "family": "nemotron"}
+      {
+        "id": "nousresearch/hermes-3-llama-3.1-405b:free",
+        "context": 131072,
+        "free": true,
+        "family": "hermes"
+      },
+      {
+        "id": "meta-llama/llama-3.3-70b-instruct:free",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "meta-llama/llama-3.2-3b-instruct:free",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash:free",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it:free",
+        "context": 128000,
+        "free": true,
+        "family": "gemma"
+      },
+      {
+        "id": "google/gemma-4-31b-it:free",
+        "context": 128000,
+        "free": true,
+        "family": "gemma"
+      },
+      {
+        "id": "qwen/qwen3-coder:free",
+        "context": 262144,
+        "free": true,
+        "family": "qwen"
+      },
+      {
+        "id": "qwen/qwen3-next-80b-a3b-instruct:free",
+        "context": 262144,
+        "free": true,
+        "family": "qwen"
+      },
+      {
+        "id": "openai/gpt-oss-120b:free",
+        "context": 131072,
+        "free": true,
+        "family": "gpt-oss"
+      },
+      {
+        "id": "openai/gpt-oss-20b:free",
+        "context": 131072,
+        "free": true,
+        "family": "gpt-oss"
+      },
+      {
+        "id": "z-ai/glm-4.5-air:free",
+        "context": 128000,
+        "free": true,
+        "family": "glm"
+      },
+      {
+        "id": "minimax/minimax-m2.5:free",
+        "context": 200000,
+        "free": true,
+        "family": "minimax"
+      },
+      {
+        "id": "nvidia/nemotron-3-super-120b-a12b:free",
+        "context": 128000,
+        "free": true,
+        "family": "nemotron"
+      }
     ],
     "signup_steps": [
       "Go to openrouter.ai",
@@ -123,10 +293,19 @@
       "Navigate to Keys page",
       "Create API key"
     ],
-    "caveats": ["Shared 50 RPD across all free models", "Free model availability varies", "Add $10 once to lift to 1,000 RPD"],
+    "caveats": [
+      "Shared 50 RPD across all free models",
+      "Free model availability varies",
+      "Add $10 once to lift to 1,000 RPD"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["aggregator", "no-card", "many-models", "free-forever"]
+    "tags": [
+      "aggregator",
+      "no-card",
+      "many-models",
+      "free-forever"
+    ]
   },
   {
     "id": "cerebras",
@@ -149,8 +328,18 @@
       "notes": "Also 900 RPH / 1M TPH per model"
     },
     "models": [
-      {"id": "llama3.1-8b", "context": 8192, "free": true, "family": "llama"},
-      {"id": "gpt-oss-120b", "context": 131072, "free": true, "family": "gpt-oss"}
+      {
+        "id": "llama3.1-8b",
+        "context": 8192,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "gpt-oss-120b",
+        "context": 131072,
+        "free": true,
+        "family": "gpt-oss"
+      }
     ],
     "signup_steps": [
       "Go to cloud.cerebras.ai",
@@ -158,10 +347,17 @@
       "Navigate to API Keys",
       "Generate new key"
     ],
-    "caveats": ["Limited model selection on free tier", "Highest-throughput inference available"],
+    "caveats": [
+      "Limited model selection on free tier",
+      "Highest-throughput inference available"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["fast-inference", "no-card", "free-forever"]
+    "tags": [
+      "fast-inference",
+      "no-card",
+      "free-forever"
+    ]
   },
   {
     "id": "mistral",
@@ -184,13 +380,49 @@
       "notes": "1 req/sec per model, 500k TPM, 1B tokens/month"
     },
     "models": [
-      {"id": "mistral-large-latest", "context": 128000, "free": true, "family": "mistral"},
-      {"id": "mistral-small-latest", "context": 128000, "free": true, "family": "mistral"},
-      {"id": "ministral-8b-latest", "context": 128000, "free": true, "family": "mistral"},
-      {"id": "ministral-3b-latest", "context": 128000, "free": true, "family": "mistral"},
-      {"id": "open-mistral-nemo", "context": 128000, "free": true, "family": "mistral"},
-      {"id": "pixtral-12b-2409", "context": 128000, "free": true, "family": "pixtral", "notes": "Vision"},
-      {"id": "codestral-latest", "context": 32000, "free": true, "family": "codestral"}
+      {
+        "id": "mistral-large-latest",
+        "context": 128000,
+        "free": true,
+        "family": "mistral"
+      },
+      {
+        "id": "mistral-small-latest",
+        "context": 128000,
+        "free": true,
+        "family": "mistral"
+      },
+      {
+        "id": "ministral-8b-latest",
+        "context": 128000,
+        "free": true,
+        "family": "mistral"
+      },
+      {
+        "id": "ministral-3b-latest",
+        "context": 128000,
+        "free": true,
+        "family": "mistral"
+      },
+      {
+        "id": "open-mistral-nemo",
+        "context": 128000,
+        "free": true,
+        "family": "mistral"
+      },
+      {
+        "id": "pixtral-12b-2409",
+        "context": 128000,
+        "free": true,
+        "family": "pixtral",
+        "notes": "Vision"
+      },
+      {
+        "id": "codestral-latest",
+        "context": 32000,
+        "free": true,
+        "family": "codestral"
+      }
     ],
     "signup_steps": [
       "Go to console.mistral.ai",
@@ -199,10 +431,19 @@
       "Opt in to Experiment plan (data used for training)",
       "Generate API key"
     ],
-    "caveats": ["Phone verification required", "Free tier opts in to data training", "Free tier blocked in some regions"],
+    "caveats": [
+      "Phone verification required",
+      "Free tier opts in to data training",
+      "Free tier blocked in some regions"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": false,
-    "tags": ["mistral", "phone-verify", "free-forever", "kyc"]
+    "tags": [
+      "mistral",
+      "phone-verify",
+      "free-forever",
+      "kyc"
+    ]
   },
   {
     "id": "cohere",
@@ -225,14 +466,54 @@
       "notes": "20 RPM / 1,000 requests/month shared monthly quota across all models"
     },
     "models": [
-      {"id": "command-a-03-2025", "context": 256000, "free": true, "family": "command"},
-      {"id": "command-a-reasoning-08-2025", "context": 256000, "free": true, "family": "command"},
-      {"id": "command-a-vision-07-2025", "context": 256000, "free": true, "family": "command"},
-      {"id": "command-r-08-2024", "context": 128000, "free": true, "family": "command"},
-      {"id": "command-r-plus-08-2024", "context": 128000, "free": true, "family": "command"},
-      {"id": "command-r7b-12-2024", "context": 128000, "free": true, "family": "command"},
-      {"id": "c4ai-aya-expanse-32b", "context": 128000, "free": true, "family": "aya"},
-      {"id": "c4ai-aya-vision-32b", "context": 128000, "free": true, "family": "aya"}
+      {
+        "id": "command-a-03-2025",
+        "context": 256000,
+        "free": true,
+        "family": "command"
+      },
+      {
+        "id": "command-a-reasoning-08-2025",
+        "context": 256000,
+        "free": true,
+        "family": "command"
+      },
+      {
+        "id": "command-a-vision-07-2025",
+        "context": 256000,
+        "free": true,
+        "family": "command"
+      },
+      {
+        "id": "command-r-08-2024",
+        "context": 128000,
+        "free": true,
+        "family": "command"
+      },
+      {
+        "id": "command-r-plus-08-2024",
+        "context": 128000,
+        "free": true,
+        "family": "command"
+      },
+      {
+        "id": "command-r7b-12-2024",
+        "context": 128000,
+        "free": true,
+        "family": "command"
+      },
+      {
+        "id": "c4ai-aya-expanse-32b",
+        "context": 128000,
+        "free": true,
+        "family": "aya"
+      },
+      {
+        "id": "c4ai-aya-vision-32b",
+        "context": 128000,
+        "free": true,
+        "family": "aya"
+      }
     ],
     "signup_steps": [
       "Go to dashboard.cohere.com",
@@ -240,10 +521,18 @@
       "Navigate to API Keys",
       "Use the default trial key or create new"
     ],
-    "caveats": ["Trial keys limited to 1,000 requests/month total", "Trial keys free; production keys paid"],
+    "caveats": [
+      "Trial keys limited to 1,000 requests/month total",
+      "Trial keys free; production keys paid"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": false,
-    "tags": ["command", "rag-friendly", "no-card", "free-forever"]
+    "tags": [
+      "command",
+      "rag-friendly",
+      "no-card",
+      "free-forever"
+    ]
   },
   {
     "id": "huggingface",
@@ -253,7 +542,7 @@
     "tagline": "Routes through partner providers with monthly credits",
     "free_tier": {
       "type": "free_credits",
-      "credits_usd": 0.10,
+      "credits_usd": 0.1,
       "expires_days": 30,
       "requires_card": false,
       "requires_kyc": false
@@ -266,10 +555,30 @@
       "notes": "Capped by $0.10/month credits across routed providers; PRO tier ($9/mo) gets $2/month"
     },
     "models": [
-      {"id": "meta-llama/Llama-3.3-70B-Instruct", "context": 128000, "free": true, "family": "llama"},
-      {"id": "Qwen/Qwen3-32B", "context": 32768, "free": true, "family": "qwen"},
-      {"id": "deepseek-ai/DeepSeek-V3", "context": 128000, "free": true, "family": "deepseek"},
-      {"id": "openai/gpt-oss-120b", "context": 131072, "free": true, "family": "gpt-oss"}
+      {
+        "id": "meta-llama/Llama-3.3-70B-Instruct",
+        "context": 128000,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "Qwen/Qwen3-32B",
+        "context": 32768,
+        "free": true,
+        "family": "qwen"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V3",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "openai/gpt-oss-120b",
+        "context": 131072,
+        "free": true,
+        "family": "gpt-oss"
+      }
     ],
     "signup_steps": [
       "Go to huggingface.co/join",
@@ -277,10 +586,17 @@
       "Navigate to Settings → Access Tokens",
       "Create token with inference scope"
     ],
-    "caveats": ["Only $0.10/month free credits", "Routes through partner providers (Together, Replicate, etc.)"],
+    "caveats": [
+      "Only $0.10/month free credits",
+      "Routes through partner providers (Together, Replicate, etc.)"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["aggregator", "no-card", "free-credits"]
+    "tags": [
+      "aggregator",
+      "no-card",
+      "free-credits"
+    ]
   },
   {
     "id": "github-models",
@@ -303,22 +619,102 @@
       "notes": "Free tier: very restrictive token limits per call (~4k input, 4k output); higher with Copilot Pro"
     },
     "models": [
-      {"id": "openai/gpt-5", "context": 200000, "free": true, "family": "gpt"},
-      {"id": "openai/gpt-5-mini", "context": 200000, "free": true, "family": "gpt"},
-      {"id": "openai/gpt-5-nano", "context": 200000, "free": true, "family": "gpt"},
-      {"id": "openai/gpt-4.1", "context": 1000000, "free": true, "family": "gpt"},
-      {"id": "openai/gpt-4o", "context": 128000, "free": true, "family": "gpt"},
-      {"id": "openai/o3", "context": 200000, "free": true, "family": "openai-o"},
-      {"id": "openai/o4-mini", "context": 200000, "free": true, "family": "openai-o"},
-      {"id": "deepseek/DeepSeek-R1", "context": 128000, "free": true, "family": "deepseek"},
-      {"id": "deepseek/DeepSeek-V3-0324", "context": 128000, "free": true, "family": "deepseek"},
-      {"id": "meta/Llama-3.3-70B-Instruct", "context": 128000, "free": true, "family": "llama"},
-      {"id": "meta/Llama-4-Maverick-17B-128E-Instruct-FP8", "context": 1000000, "free": true, "family": "llama"},
-      {"id": "xai/grok-3", "context": 131072, "free": true, "family": "grok"},
-      {"id": "mistral-ai/Mistral-Medium-3", "context": 128000, "free": true, "family": "mistral"},
-      {"id": "microsoft/Phi-4", "context": 16000, "free": true, "family": "phi"},
-      {"id": "microsoft/Phi-4-reasoning", "context": 32000, "free": true, "family": "phi"},
-      {"id": "cohere/Cohere-Command-A", "context": 256000, "free": true, "family": "command"}
+      {
+        "id": "openai/gpt-5",
+        "context": 200000,
+        "free": true,
+        "family": "gpt"
+      },
+      {
+        "id": "openai/gpt-5-mini",
+        "context": 200000,
+        "free": true,
+        "family": "gpt"
+      },
+      {
+        "id": "openai/gpt-5-nano",
+        "context": 200000,
+        "free": true,
+        "family": "gpt"
+      },
+      {
+        "id": "openai/gpt-4.1",
+        "context": 1000000,
+        "free": true,
+        "family": "gpt"
+      },
+      {
+        "id": "openai/gpt-4o",
+        "context": 128000,
+        "free": true,
+        "family": "gpt"
+      },
+      {
+        "id": "openai/o3",
+        "context": 200000,
+        "free": true,
+        "family": "openai-o"
+      },
+      {
+        "id": "openai/o4-mini",
+        "context": 200000,
+        "free": true,
+        "family": "openai-o"
+      },
+      {
+        "id": "deepseek/DeepSeek-R1",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "deepseek/DeepSeek-V3-0324",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "meta/Llama-3.3-70B-Instruct",
+        "context": 128000,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "meta/Llama-4-Maverick-17B-128E-Instruct-FP8",
+        "context": 1000000,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "xai/grok-3",
+        "context": 131072,
+        "free": true,
+        "family": "grok"
+      },
+      {
+        "id": "mistral-ai/Mistral-Medium-3",
+        "context": 128000,
+        "free": true,
+        "family": "mistral"
+      },
+      {
+        "id": "microsoft/Phi-4",
+        "context": 16000,
+        "free": true,
+        "family": "phi"
+      },
+      {
+        "id": "microsoft/Phi-4-reasoning",
+        "context": 32000,
+        "free": true,
+        "family": "phi"
+      },
+      {
+        "id": "cohere/Cohere-Command-A",
+        "context": 256000,
+        "free": true,
+        "family": "command"
+      }
     ],
     "signup_steps": [
       "Sign up at github.com",
@@ -326,10 +722,19 @@
       "Generate Personal Access Token (PAT) with models scope",
       "Use as Authorization Bearer at https://models.github.ai/inference"
     ],
-    "caveats": ["Very restrictive per-call token limits on free tier", "Tied to Copilot subscription level", "Not for production"],
+    "caveats": [
+      "Very restrictive per-call token limits on free tier",
+      "Tied to Copilot subscription level",
+      "Not for production"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["gpt", "frontier-models", "no-card", "free-forever"]
+    "tags": [
+      "gpt",
+      "frontier-models",
+      "no-card",
+      "free-forever"
+    ]
   },
   {
     "id": "cloudflare",
@@ -352,17 +757,72 @@
       "notes": "10,000 neurons/day free allocation; neurons consumed per token vary by model"
     },
     "models": [
-      {"id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "context": 24000, "free": true, "family": "llama"},
-      {"id": "@cf/meta/llama-3.1-8b-instruct", "context": 128000, "free": true, "family": "llama"},
-      {"id": "@cf/meta/llama-4-scout-17b-16e-instruct", "context": 131072, "free": true, "family": "llama"},
-      {"id": "@cf/openai/gpt-oss-120b", "context": 131072, "free": true, "family": "gpt-oss"},
-      {"id": "@cf/openai/gpt-oss-20b", "context": 131072, "free": true, "family": "gpt-oss"},
-      {"id": "@cf/qwen/qwen3-30b-a3b-fp8", "context": 65536, "free": true, "family": "qwen"},
-      {"id": "@cf/google/gemma-4-26b-a4b-it", "context": 128000, "free": true, "family": "gemma"},
-      {"id": "@cf/moonshotai/kimi-k2.5", "context": 128000, "free": true, "family": "kimi"},
-      {"id": "@cf/zai-org/glm-4.7-flash", "context": 128000, "free": true, "family": "glm"},
-      {"id": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b", "context": 80000, "free": true, "family": "deepseek"},
-      {"id": "@cf/mistralai/mistral-small-3.1-24b-instruct", "context": 128000, "free": true, "family": "mistral"}
+      {
+        "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "context": 24000,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "@cf/meta/llama-3.1-8b-instruct",
+        "context": 128000,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "@cf/openai/gpt-oss-120b",
+        "context": 131072,
+        "free": true,
+        "family": "gpt-oss"
+      },
+      {
+        "id": "@cf/openai/gpt-oss-20b",
+        "context": 131072,
+        "free": true,
+        "family": "gpt-oss"
+      },
+      {
+        "id": "@cf/qwen/qwen3-30b-a3b-fp8",
+        "context": 65536,
+        "free": true,
+        "family": "qwen"
+      },
+      {
+        "id": "@cf/google/gemma-4-26b-a4b-it",
+        "context": 128000,
+        "free": true,
+        "family": "gemma"
+      },
+      {
+        "id": "@cf/moonshotai/kimi-k2.5",
+        "context": 128000,
+        "free": true,
+        "family": "kimi"
+      },
+      {
+        "id": "@cf/zai-org/glm-4.7-flash",
+        "context": 128000,
+        "free": true,
+        "family": "glm"
+      },
+      {
+        "id": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
+        "context": 80000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+        "context": 128000,
+        "free": true,
+        "family": "mistral"
+      }
     ],
     "signup_steps": [
       "Sign up at dash.cloudflare.com",
@@ -370,10 +830,18 @@
       "Create API Token with Workers AI scope",
       "Get account ID from URL"
     ],
-    "caveats": ["10k neurons/day = roughly tens of thousands of tokens", "Easier to consume via Workers binding"],
+    "caveats": [
+      "10k neurons/day = roughly tens of thousands of tokens",
+      "Easier to consume via Workers binding"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["edge", "no-card", "free-forever", "many-models"]
+    "tags": [
+      "edge",
+      "no-card",
+      "free-forever",
+      "many-models"
+    ]
   },
   {
     "id": "sambanova",
@@ -396,13 +864,48 @@
       "notes": "Trial credits sufficient for tens of millions of tokens at trial pricing"
     },
     "models": [
-      {"id": "Meta-Llama-3.3-70B-Instruct", "context": 131072, "free": true, "family": "llama"},
-      {"id": "Llama-4-Maverick-17B-128E-Instruct", "context": 1000000, "free": true, "family": "llama"},
-      {"id": "deepseek-ai/DeepSeek-V3.1", "context": 128000, "free": true, "family": "deepseek"},
-      {"id": "deepseek-ai/DeepSeek-V3.2", "context": 128000, "free": true, "family": "deepseek"},
-      {"id": "google/gemma-3-12b-it", "context": 128000, "free": true, "family": "gemma"},
-      {"id": "openai/gpt-oss-120b", "context": 131072, "free": true, "family": "gpt-oss"},
-      {"id": "minimaxai/minimax-m2.7", "context": 200000, "free": true, "family": "minimax"}
+      {
+        "id": "Meta-Llama-3.3-70B-Instruct",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "Llama-4-Maverick-17B-128E-Instruct",
+        "context": 1000000,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V3.1",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V3.2",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "google/gemma-3-12b-it",
+        "context": 128000,
+        "free": true,
+        "family": "gemma"
+      },
+      {
+        "id": "openai/gpt-oss-120b",
+        "context": 131072,
+        "free": true,
+        "family": "gpt-oss"
+      },
+      {
+        "id": "minimaxai/minimax-m2.7",
+        "context": 200000,
+        "free": true,
+        "family": "minimax"
+      }
     ],
     "signup_steps": [
       "Go to cloud.sambanova.ai",
@@ -410,10 +913,17 @@
       "Navigate to APIs section",
       "Generate API key"
     ],
-    "caveats": ["$5 trial credits for 3 months", "Top inference speeds for large models"],
+    "caveats": [
+      "$5 trial credits for 3 months",
+      "Top inference speeds for large models"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["fast-inference", "no-card", "free-credits"]
+    "tags": [
+      "fast-inference",
+      "no-card",
+      "free-credits"
+    ]
   },
   {
     "id": "chutes",
@@ -437,10 +947,15 @@
     },
     "models": [],
     "signup_steps": [],
-    "caveats": ["Free tier removed July 2025 due to abuse", "Now requires paid top-up"],
+    "caveats": [
+      "Free tier removed July 2025 due to abuse",
+      "Now requires paid top-up"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["discontinued"]
+    "tags": [
+      "discontinued"
+    ]
   },
   {
     "id": "nvidia-nim",
@@ -463,12 +978,42 @@
       "notes": "40 RPM; many models context-window-limited on free tier"
     },
     "models": [
-      {"id": "meta/llama-3.3-70b-instruct", "context": 128000, "free": true, "family": "llama"},
-      {"id": "meta/llama-3.1-405b-instruct", "context": 128000, "free": true, "family": "llama"},
-      {"id": "deepseek-ai/deepseek-r1", "context": 128000, "free": true, "family": "deepseek"},
-      {"id": "mistralai/mistral-large-2-instruct", "context": 128000, "free": true, "family": "mistral"},
-      {"id": "nvidia/llama-3.1-nemotron-70b-instruct", "context": 128000, "free": true, "family": "nemotron"},
-      {"id": "qwen/qwen3-coder-480b-a35b-instruct", "context": 262144, "free": true, "family": "qwen"}
+      {
+        "id": "meta/llama-3.3-70b-instruct",
+        "context": 128000,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "meta/llama-3.1-405b-instruct",
+        "context": 128000,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "deepseek-ai/deepseek-r1",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "mistralai/mistral-large-2-instruct",
+        "context": 128000,
+        "free": true,
+        "family": "mistral"
+      },
+      {
+        "id": "nvidia/llama-3.1-nemotron-70b-instruct",
+        "context": 128000,
+        "free": true,
+        "family": "nemotron"
+      },
+      {
+        "id": "qwen/qwen3-coder-480b-a35b-instruct",
+        "context": 262144,
+        "free": true,
+        "family": "qwen"
+      }
     ],
     "signup_steps": [
       "Go to build.nvidia.com",
@@ -476,10 +1021,18 @@
       "Verify phone number",
       "Generate API key from any model page"
     ],
-    "caveats": ["Phone verification required", "Free credits replenish; not unlimited", "Context windows reduced on free tier"],
+    "caveats": [
+      "Phone verification required",
+      "Free credits replenish; not unlimited",
+      "Context windows reduced on free tier"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["frontier-open", "phone-verify", "free-forever"]
+    "tags": [
+      "frontier-open",
+      "phone-verify",
+      "free-forever"
+    ]
   },
   {
     "id": "hyperbolic",
@@ -502,10 +1055,30 @@
       "notes": "Spend tracked against $1 trial credit"
     },
     "models": [
-      {"id": "deepseek-ai/DeepSeek-V3-0324", "context": 128000, "free": true, "family": "deepseek"},
-      {"id": "deepseek-ai/deepseek-r1-0528", "context": 128000, "free": true, "family": "deepseek"},
-      {"id": "meta-llama/Llama-3.3-70B-Instruct", "context": 128000, "free": true, "family": "llama"},
-      {"id": "qwen/qwen3-coder-480b-a35b-instruct", "context": 262144, "free": true, "family": "qwen"}
+      {
+        "id": "deepseek-ai/DeepSeek-V3-0324",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "deepseek-ai/deepseek-r1-0528",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "meta-llama/Llama-3.3-70B-Instruct",
+        "context": 128000,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "qwen/qwen3-coder-480b-a35b-instruct",
+        "context": 262144,
+        "free": true,
+        "family": "qwen"
+      }
     ],
     "signup_steps": [
       "Go to app.hyperbolic.ai",
@@ -513,10 +1086,16 @@
       "Navigate to Settings → API Keys",
       "Create new key"
     ],
-    "caveats": ["$1 starter credit only; need to top up for ongoing use"],
+    "caveats": [
+      "$1 starter credit only; need to top up for ongoing use"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["open-source", "no-card", "free-credits"]
+    "tags": [
+      "open-source",
+      "no-card",
+      "free-credits"
+    ]
   },
   {
     "id": "ai21",
@@ -539,8 +1118,18 @@
       "notes": "Trial credits gate usage; rate limits per model on dashboard"
     },
     "models": [
-      {"id": "jamba-large-1.6", "context": 256000, "free": true, "family": "jamba"},
-      {"id": "jamba-mini-1.6", "context": 256000, "free": true, "family": "jamba"}
+      {
+        "id": "jamba-large-1.6",
+        "context": 256000,
+        "free": true,
+        "family": "jamba"
+      },
+      {
+        "id": "jamba-mini-1.6",
+        "context": 256000,
+        "free": true,
+        "family": "jamba"
+      }
     ],
     "signup_steps": [
       "Go to studio.ai21.com",
@@ -548,10 +1137,18 @@
       "Navigate to API Keys",
       "Generate key"
     ],
-    "caveats": ["$10 credits valid 3 months", "Jamba models only"],
+    "caveats": [
+      "$10 credits valid 3 months",
+      "Jamba models only"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": false,
-    "tags": ["jamba", "long-context", "free-credits", "trial"]
+    "tags": [
+      "jamba",
+      "long-context",
+      "free-credits",
+      "trial"
+    ]
   },
   {
     "id": "deepinfra",
@@ -575,10 +1172,14 @@
     },
     "models": [],
     "signup_steps": [],
-    "caveats": ["Removed free credits; minimal funding required to use API"],
+    "caveats": [
+      "Removed free credits; minimal funding required to use API"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["paid-only"]
+    "tags": [
+      "paid-only"
+    ]
   },
   {
     "id": "fireworks",
@@ -601,19 +1202,40 @@
       "notes": "Throughput-based; gated by $1 trial credits"
     },
     "models": [
-      {"id": "accounts/fireworks/models/llama-v3p3-70b-instruct", "context": 131072, "free": true, "family": "llama"},
-      {"id": "accounts/fireworks/models/deepseek-v3", "context": 128000, "free": true, "family": "deepseek"},
-      {"id": "accounts/fireworks/models/qwen3-235b-a22b", "context": 131072, "free": true, "family": "qwen"}
+      {
+        "id": "accounts/fireworks/models/llama-v3p3-70b-instruct",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "accounts/fireworks/models/deepseek-v3",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "accounts/fireworks/models/qwen3-235b-a22b",
+        "context": 131072,
+        "free": true,
+        "family": "qwen"
+      }
     ],
     "signup_steps": [
       "Sign up at fireworks.ai",
       "Verify email",
       "Generate API key from console"
     ],
-    "caveats": ["Tiny $1 starter credit; mostly intended for production paid use"],
+    "caveats": [
+      "Tiny $1 starter credit; mostly intended for production paid use"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["fast-inference", "open-source", "trial"]
+    "tags": [
+      "fast-inference",
+      "open-source",
+      "trial"
+    ]
   },
   {
     "id": "xai",
@@ -637,10 +1259,16 @@
     },
     "models": [],
     "signup_steps": [],
-    "caveats": ["Earlier $25/month free credit promo discontinued", "Grok 3/4 available via paid API or via GitHub Models for free"],
+    "caveats": [
+      "Earlier $25/month free credit promo discontinued",
+      "Grok 3/4 available via paid API or via GitHub Models for free"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["grok", "paid-only"]
+    "tags": [
+      "grok",
+      "paid-only"
+    ]
   },
   {
     "id": "deepseek",
@@ -664,10 +1292,16 @@
     },
     "models": [],
     "signup_steps": [],
-    "caveats": ["No free tier as of 2026", "DeepSeek models still free via OpenRouter, NVIDIA NIM, GitHub Models"],
+    "caveats": [
+      "No free tier as of 2026",
+      "DeepSeek models still free via OpenRouter, NVIDIA NIM, GitHub Models"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["deepseek", "paid-only"]
+    "tags": [
+      "deepseek",
+      "paid-only"
+    ]
   },
   {
     "id": "alibaba-modelstudio",
@@ -690,12 +1324,42 @@
       "notes": "1,000,000 free tokens per model upon activation; rate limits per model"
     },
     "models": [
-      {"id": "qwen-max", "context": 32000, "free": true, "family": "qwen"},
-      {"id": "qwen-plus", "context": 131072, "free": true, "family": "qwen"},
-      {"id": "qwen-turbo", "context": 1000000, "free": true, "family": "qwen"},
-      {"id": "qwen3-coder-plus", "context": 1000000, "free": true, "family": "qwen"},
-      {"id": "qwen-vl-max", "context": 32000, "free": true, "family": "qwen"},
-      {"id": "qwen3-235b-a22b-instruct-2507", "context": 262144, "free": true, "family": "qwen"}
+      {
+        "id": "qwen-max",
+        "context": 32000,
+        "free": true,
+        "family": "qwen"
+      },
+      {
+        "id": "qwen-plus",
+        "context": 131072,
+        "free": true,
+        "family": "qwen"
+      },
+      {
+        "id": "qwen-turbo",
+        "context": 1000000,
+        "free": true,
+        "family": "qwen"
+      },
+      {
+        "id": "qwen3-coder-plus",
+        "context": 1000000,
+        "free": true,
+        "family": "qwen"
+      },
+      {
+        "id": "qwen-vl-max",
+        "context": 32000,
+        "free": true,
+        "family": "qwen"
+      },
+      {
+        "id": "qwen3-235b-a22b-instruct-2507",
+        "context": 262144,
+        "free": true,
+        "family": "qwen"
+      }
     ],
     "signup_steps": [
       "Sign up at alibabacloud.com (international)",
@@ -703,10 +1367,17 @@
       "Activate Model Studio (Bailian)",
       "Generate API key from console"
     ],
-    "caveats": ["KYC required for international account", "1M tokens per model; not unlimited"],
+    "caveats": [
+      "KYC required for international account",
+      "1M tokens per model; not unlimited"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["qwen", "free-credits", "kyc"]
+    "tags": [
+      "qwen",
+      "free-credits",
+      "kyc"
+    ]
   },
   {
     "id": "zhipu",
@@ -729,9 +1400,25 @@
       "notes": "GLM-4.5-Flash and GLM-4-Flash free; other models priced per token"
     },
     "models": [
-      {"id": "glm-4.5-flash", "context": 128000, "free": true, "family": "glm"},
-      {"id": "glm-4-flash", "context": 128000, "free": true, "family": "glm"},
-      {"id": "glm-4.5-air", "context": 128000, "free": false, "family": "glm", "notes": "Paid (very cheap)"}
+      {
+        "id": "glm-4.5-flash",
+        "context": 128000,
+        "free": true,
+        "family": "glm"
+      },
+      {
+        "id": "glm-4-flash",
+        "context": 128000,
+        "free": true,
+        "family": "glm"
+      },
+      {
+        "id": "glm-4.5-air",
+        "context": 128000,
+        "free": false,
+        "family": "glm",
+        "notes": "Paid (very cheap)"
+      }
     ],
     "signup_steps": [
       "Go to open.bigmodel.cn (Chinese) or z.ai (international)",
@@ -739,10 +1426,18 @@
       "Complete KYC (China account requires ID; international requires phone)",
       "Generate API key"
     ],
-    "caveats": ["KYC required", "Chinese account easier to register from Asia", "International gateway via z.ai"],
+    "caveats": [
+      "KYC required",
+      "Chinese account easier to register from Asia",
+      "International gateway via z.ai"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["glm", "kyc", "free-forever"]
+    "tags": [
+      "glm",
+      "kyc",
+      "free-forever"
+    ]
   },
   {
     "id": "inference-net",
@@ -765,9 +1460,24 @@
       "notes": "$1 starter; up to $25 with email survey"
     },
     "models": [
-      {"id": "meta-llama/llama-3.3-70b-instruct", "context": 131072, "free": true, "family": "llama"},
-      {"id": "deepseek/deepseek-v3", "context": 128000, "free": true, "family": "deepseek"},
-      {"id": "qwen/qwen3-32b", "context": 131072, "free": true, "family": "qwen"}
+      {
+        "id": "meta-llama/llama-3.3-70b-instruct",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "deepseek/deepseek-v3",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "qwen/qwen3-32b",
+        "context": 131072,
+        "free": true,
+        "family": "qwen"
+      }
     ],
     "signup_steps": [
       "Sign up at inference.net",
@@ -775,10 +1485,16 @@
       "Optionally complete survey for additional $25 credits",
       "Generate API key"
     ],
-    "caveats": ["Bonus survey credit subject to availability"],
+    "caveats": [
+      "Bonus survey credit subject to availability"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["open-source", "no-card", "trial"]
+    "tags": [
+      "open-source",
+      "no-card",
+      "trial"
+    ]
   },
   {
     "id": "targon",
@@ -801,18 +1517,35 @@
       "notes": "Pay-per-use against trial credit"
     },
     "models": [
-      {"id": "deepseek-ai/DeepSeek-V3", "context": 128000, "free": true, "family": "deepseek"},
-      {"id": "meta-llama/Llama-3.3-70B-Instruct", "context": 131072, "free": true, "family": "llama"}
+      {
+        "id": "deepseek-ai/DeepSeek-V3",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      },
+      {
+        "id": "meta-llama/Llama-3.3-70B-Instruct",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      }
     ],
     "signup_steps": [
       "Sign up at targon.com",
       "Verify email",
       "Get API key from dashboard"
     ],
-    "caveats": ["Small starter credit", "Smaller / less mature than OpenRouter"],
+    "caveats": [
+      "Small starter credit",
+      "Smaller / less mature than OpenRouter"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["bittensor", "open-source", "trial"]
+    "tags": [
+      "bittensor",
+      "open-source",
+      "trial"
+    ]
   },
   {
     "id": "avian",
@@ -835,18 +1568,33 @@
       "notes": "Free credits gate usage; specific RPM not published"
     },
     "models": [
-      {"id": "meta-llama/Meta-Llama-3.1-405B-Instruct", "context": 131072, "free": true, "family": "llama"},
-      {"id": "meta-llama/Meta-Llama-3.3-70B-Instruct", "context": 131072, "free": true, "family": "llama"}
+      {
+        "id": "meta-llama/Meta-Llama-3.1-405B-Instruct",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "meta-llama/Meta-Llama-3.3-70B-Instruct",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      }
     ],
     "signup_steps": [
       "Sign up at avian.io",
       "Verify email",
       "Generate API key from dashboard"
     ],
-    "caveats": ["Smaller provider; reliability not benchmarked"],
+    "caveats": [
+      "Smaller provider; reliability not benchmarked"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["open-source", "trial"]
+    "tags": [
+      "open-source",
+      "trial"
+    ]
   },
   {
     "id": "together",
@@ -869,18 +1617,34 @@
       "notes": "Free Llama Vision-Free endpoint; otherwise spend against $1 starter credit"
     },
     "models": [
-      {"id": "meta-llama/Llama-Vision-Free", "context": 131072, "free": true, "family": "llama"},
-      {"id": "meta-llama/Llama-3.3-70B-Instruct-Turbo-Free", "context": 131072, "free": true, "family": "llama"}
+      {
+        "id": "meta-llama/Llama-Vision-Free",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo-Free",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      }
     ],
     "signup_steps": [
       "Sign up at together.ai",
       "Verify email",
       "Get API key from settings"
     ],
-    "caveats": ["Only specific *-Free endpoints are free; everything else is paid", "Limited starter credits"],
+    "caveats": [
+      "Only specific *-Free endpoints are free; everything else is paid",
+      "Limited starter credits"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["open-source", "free-credits"]
+    "tags": [
+      "open-source",
+      "free-credits"
+    ]
   },
   {
     "id": "scaleway",
@@ -903,15 +1667,60 @@
       "notes": "1,000,000 tokens free across models"
     },
     "models": [
-      {"id": "llama-3.3-70b-instruct", "context": 131072, "free": true, "family": "llama"},
-      {"id": "qwen3-235b-a22b-instruct-2507", "context": 262144, "free": true, "family": "qwen"},
-      {"id": "qwen3-coder-30b-a3b-instruct", "context": 262144, "free": true, "family": "qwen"},
-      {"id": "gpt-oss-120b", "context": 131072, "free": true, "family": "gpt-oss"},
-      {"id": "gemma-3-27b-it", "context": 128000, "free": true, "family": "gemma"},
-      {"id": "mistral-small-3.2-24b-instruct-2506", "context": 128000, "free": true, "family": "mistral"},
-      {"id": "devstral-2-123b-instruct-2512", "context": 128000, "free": true, "family": "mistral"},
-      {"id": "pixtral-12b-2409", "context": 128000, "free": true, "family": "pixtral"},
-      {"id": "whisper-large-v3", "context": null, "free": true, "family": "whisper"}
+      {
+        "id": "llama-3.3-70b-instruct",
+        "context": 131072,
+        "free": true,
+        "family": "llama"
+      },
+      {
+        "id": "qwen3-235b-a22b-instruct-2507",
+        "context": 262144,
+        "free": true,
+        "family": "qwen"
+      },
+      {
+        "id": "qwen3-coder-30b-a3b-instruct",
+        "context": 262144,
+        "free": true,
+        "family": "qwen"
+      },
+      {
+        "id": "gpt-oss-120b",
+        "context": 131072,
+        "free": true,
+        "family": "gpt-oss"
+      },
+      {
+        "id": "gemma-3-27b-it",
+        "context": 128000,
+        "free": true,
+        "family": "gemma"
+      },
+      {
+        "id": "mistral-small-3.2-24b-instruct-2506",
+        "context": 128000,
+        "free": true,
+        "family": "mistral"
+      },
+      {
+        "id": "devstral-2-123b-instruct-2512",
+        "context": 128000,
+        "free": true,
+        "family": "mistral"
+      },
+      {
+        "id": "pixtral-12b-2409",
+        "context": 128000,
+        "free": true,
+        "family": "pixtral"
+      },
+      {
+        "id": "whisper-large-v3",
+        "context": null,
+        "free": true,
+        "family": "whisper"
+      }
     ],
     "signup_steps": [
       "Sign up at console.scaleway.com",
@@ -919,10 +1728,18 @@
       "Activate Generative APIs",
       "Generate API key"
     ],
-    "caveats": ["EU-only data residency benefit", "Card required (KYC) but 1M tokens free", "Best for EU/GDPR users"],
+    "caveats": [
+      "EU-only data residency benefit",
+      "Card required (KYC) but 1M tokens free",
+      "Best for EU/GDPR users"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["eu-hosted", "free-credits", "kyc"]
+    "tags": [
+      "eu-hosted",
+      "free-credits",
+      "kyc"
+    ]
   },
   {
     "id": "vercel-ai-gateway",
@@ -945,19 +1762,113 @@
       "notes": "$5/month renewable credits; routes to many providers"
     },
     "models": [
-      {"id": "openai/gpt-5", "context": 200000, "free": true, "family": "gpt", "notes": "Routed via gateway"},
-      {"id": "anthropic/claude-sonnet-4.5", "context": 200000, "free": true, "family": "claude"},
-      {"id": "xai/grok-4", "context": 131072, "free": true, "family": "grok"},
-      {"id": "meta/llama-4-maverick", "context": 1000000, "free": true, "family": "llama"}
+      {
+        "id": "openai/gpt-5",
+        "context": 200000,
+        "free": true,
+        "family": "gpt",
+        "notes": "Routed via gateway"
+      },
+      {
+        "id": "anthropic/claude-sonnet-4.5",
+        "context": 200000,
+        "free": true,
+        "family": "claude"
+      },
+      {
+        "id": "xai/grok-4",
+        "context": 131072,
+        "free": true,
+        "family": "grok"
+      },
+      {
+        "id": "meta/llama-4-maverick",
+        "context": 1000000,
+        "free": true,
+        "family": "llama"
+      }
     ],
     "signup_steps": [
       "Sign up at vercel.com",
       "Add AI Gateway integration",
       "Get API key from AI tab"
     ],
-    "caveats": ["$5/month aggregate quota across providers", "Routes through partner pricing"],
+    "caveats": [
+      "$5/month aggregate quota across providers",
+      "Routes through partner pricing"
+    ],
     "geo_blocked_countries": [],
     "openai_compatible": true,
-    "tags": ["aggregator", "no-card", "free-credits"]
+    "tags": [
+      "aggregator",
+      "no-card",
+      "free-credits"
+    ]
+  },
+  {
+    "id": "coderplan",
+    "name": "CoderPlan",
+    "homepage": "https://coderplan.ai",
+    "signup_url": "https://coderplan.ai/register",
+    "tagline": "Unified LLM API gateway with OpenAI-compatible access to 20+ models at ~0.7x pricing",
+    "free_tier": {
+      "type": "trial",
+      "credits_usd": 1.5,
+      "expires_days": null,
+      "requires_card": false,
+      "requires_kyc": false
+    },
+    "rate_limits": {
+      "rpm": null,
+      "rpd": null,
+      "tpm": null,
+      "tpd": null,
+      "notes": "Pay-per-use against signup credit balance"
+    },
+    "models": [
+      {
+        "id": "anthropic/claude-sonnet-4-20250514",
+        "context": 200000,
+        "free": true,
+        "family": "claude"
+      },
+      {
+        "id": "openai/gpt-4.1",
+        "context": 1000000,
+        "free": true,
+        "family": "gpt"
+      },
+      {
+        "id": "google/gemini-2.5-flash",
+        "context": 1000000,
+        "free": true,
+        "family": "gemini"
+      },
+      {
+        "id": "deepseek/deepseek-r1",
+        "context": 128000,
+        "free": true,
+        "family": "deepseek"
+      }
+    ],
+    "signup_steps": [
+      "Go to coderplan.ai/register",
+      "Sign up with email",
+      "Get API key from dashboard",
+      "Use api.coderplan.ai as OpenAI-compatible base URL"
+    ],
+    "caveats": [
+      "Trial credits are one-time signup bonus",
+      "After credits: pay-per-use at ~0.7x official pricing",
+      "Primarily serves Chinese developer market"
+    ],
+    "geo_blocked_countries": [],
+    "openai_compatible": true,
+    "tags": [
+      "api-gateway",
+      "multi-model",
+      "trial",
+      "china"
+    ]
   }
 ]
