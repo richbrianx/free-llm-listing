@@ -6,8 +6,8 @@ _Cross-provider lookup: which model is available where, sorted by coverage. Auto
 
 ## Overview
 
-- **45** model families across **22** providers
-- **131** total free model entries
+- **49** model families across **23** providers
+- **135** total free model entries
 
 ## By Coverage
 
@@ -84,7 +84,7 @@ _7 providers_
 
 ### Gpt
 
-_6 providers_
+_7 providers_
 
 - **GitHub Models**: `openai/gpt-4.1` (1000k ctx)
 - **GitHub Models**: `openai/gpt-4o` (128k ctx)
@@ -92,6 +92,7 @@ _6 providers_
 - **GitHub Models**: `openai/gpt-5-mini` (200k ctx)
 - **GitHub Models**: `openai/gpt-5-nano` (200k ctx)
 - **Vercel AI Gateway**: `openai/gpt-5` (200k ctx)
+- **CoderPlan**: `openai/gpt-4.1` (1000k ctx)
 
 ### Glm
 
@@ -125,8 +126,9 @@ _5 providers_
 
 ### Deepseek R1
 
-_3 providers_
+_4 providers_
 
+- **CoderPlan**: `deepseek/deepseek-r1` (128k ctx)
 - **GitHub Models**: `deepseek/DeepSeek-R1` (128k ctx)
 - **Hyperbolic**: `deepseek-ai/deepseek-r1-0528` (128k ctx)
 - **NVIDIA NIM (build.nvidia.com)**: `deepseek-ai/deepseek-r1` (128k ctx)
@@ -196,10 +198,11 @@ _2 providers_
 
 ### Gemini 2.5 Flash
 
-_2 providers_
+_3 providers_
 
 - **Google AI Studio**: `gemini-2.5-flash` (1000k ctx)
 - **Google AI Studio**: `gemini-2.5-flash-lite` (1000k ctx)
+- **CoderPlan**: `google/gemini-2.5-flash` (1000k ctx)
 
 ### Gemini Other
 
@@ -293,8 +296,9 @@ _1 provider_
 
 ### Claude
 
-_1 provider_
+_2 providers_
 
+- **CoderPlan**: `anthropic/claude-sonnet-4-20250514` (200k ctx)
 - **Vercel AI Gateway**: `anthropic/claude-sonnet-4.5` (200k ctx)
 
 ### Codestral
