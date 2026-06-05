@@ -2,7 +2,7 @@
 
 A curated, auto-updated directory of LLM API providers offering free tier access. Single source of truth: [`data/providers.json`](data/providers.json).
 
-**22** active providers · **131** free models · last updated **2026-05-22** UTC
+**23** active providers · **131** free models · last updated **2026-05-22** UTC
 
 → See [Model Coverage Matrix](docs/model-matrix.md) for cross-provider model lookup.
 
@@ -33,6 +33,7 @@ A curated, auto-updated directory of LLM API providers offering free tier access
   - [Fireworks AI](#fireworks-ai)
   - [Inference.net](#inferencenet)
   - [Targon](#targon)
+  - [CoderPlan](#coderplan)
 - [Discontinued / No Longer Free](#discontinued-no-longer-free)
 
 ## Free Forever
@@ -689,6 +690,34 @@ _Bittensor-backed open-model API_
 **Caveats**
 - Small starter credit
 - Smaller / less mature than OpenRouter
+
+### CoderPlan
+
+_Unified LLM API gateway with OpenAI-compatible access to 20+ models at ~0.7x pricing_
+
+**Trial** · No card required · Free credits: $1.50 · OpenAI-compatible
+
+[Homepage](https://coderplan.ai) · [Signup](https://coderplan.ai/register)
+
+**Rate Limits**
+- Pay-per-use against signup credit balance
+
+**Models** (4)
+- `anthropic/claude-sonnet-4-20250514` (200k context)
+- `openai/gpt-4.1` (1000k context)
+- `google/gemini-2.5-flash` (1000k context)
+- `deepseek/deepseek-r1` (128k context)
+
+**How to Sign Up**
+1. Go to coderplan.ai/register
+2. Sign up with email
+3. Get API key from dashboard
+4. Use api.coderplan.ai as OpenAI-compatible base URL
+
+**Caveats**
+- Trial credits are one-time signup bonus
+- After credits: pay-per-use at ~0.7x official pricing
+- Primarily serves Chinese developer market
 
 ## Discontinued / No Longer Free
 
