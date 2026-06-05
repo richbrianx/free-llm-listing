@@ -2,7 +2,7 @@
 
 Direktori penyedia API LLM yang menawarkan akses tier gratis, kurasi dan auto-update. Sumber data: [`data/providers.json`](data/providers.json).
 
-**22** provider aktif · **131** model gratis · update terakhir **2026-05-22** UTC
+**23** provider aktif · **131** model gratis · update terakhir **2026-05-22** UTC
 
 → Lihat [Matrix Cakupan Model](docs/model-matrix.md) untuk pencarian model lintas provider.
 
@@ -33,6 +33,7 @@ Direktori penyedia API LLM yang menawarkan akses tier gratis, kurasi dan auto-up
   - [Fireworks AI](#fireworks-ai)
   - [Inference.net](#inferencenet)
   - [Targon](#targon)
+  - [CoderPlan](#coderplan)
 - [Sudah Tidak Gratis](#sudah-tidak-gratis)
 
 ## Gratis Selamanya
@@ -689,6 +690,34 @@ _Bittensor-backed open-model API_
 **Catatan Penting**
 - Small starter credit
 - Smaller / less mature than OpenRouter
+
+### CoderPlan
+
+_Gateway LLM API terpadu dengan akses OpenAI-compatible ke 20+ model dengan harga ~0.7x_
+
+**Trial** · Tanpa kartu · Kredit gratis: $1.50 · OpenAI-compatible
+
+[Homepage](https://coderplan.ai) · [Daftar](https://coderplan.ai/register)
+
+**Batas Rate**
+- Pay-per-use terhadap saldo kredit pendaftaran
+
+**Models** (4)
+- `anthropic/claude-sonnet-4-20250514` (konteks 200k)
+- `openai/gpt-4.1` (konteks 1000k)
+- `google/gemini-2.5-flash` (konteks 1000k)
+- `deepseek/deepseek-r1` (konteks 128k)
+
+**Cara Mendaftar**
+1. Kunjungi coderplan.ai/register
+2. Daftar dengan email
+3. Dapatkan API key dari dashboard
+4. Gunakan api.coderplan.ai sebagai base URL OpenAI-compatible
+
+**Peringatan**
+- Kredit trial adalah bonus pendaftaran satu kali
+- Setelah kredit: pay-per-use dengan harga ~0.7x resmi
+- Utamanya melayani pasar developer Tiongkok
 
 ## Sudah Tidak Gratis
 
