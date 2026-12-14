@@ -1,13 +1,13 @@
 # Model Coverage Matrix
 
-_Cross-provider lookup: which model is available where, sorted by coverage. Auto-generated from `data/providers.json` on 2026-05-22._
+_Cross-provider lookup: which model is available where, sorted by coverage. Auto-generated from `data/providers.json` on 2026-12-14._
 
 [← Back to README](../README.md) · [Bahasa Indonesia](../README.id.md)
 
 ## Overview
 
-- **45** model families across **22** providers
-- **131** total free model entries
+- **45** model families across **23** providers
+- **134** total free model entries
 
 ## By Coverage
 
@@ -123,6 +123,14 @@ _5 providers_
 - **OpenRouter**: `qwen/qwen3-coder:free` (262k ctx)
 - **Scaleway Generative APIs**: `qwen3-coder-30b-a3b-instruct` (262k ctx)
 
+### Claude
+
+_3 providers_
+
+- **Vercel AI Gateway**: `anthropic/claude-sonnet-4.5` (200k ctx)
+- **YisamaAPI**: `claude-fable-5-2` (1000k ctx)
+- **YisamaAPI**: `claude-opus-5-5` (1000k ctx)
+
 ### Deepseek R1
 
 _3 providers_
@@ -193,6 +201,13 @@ _2 providers_
 
 - **Cohere**: `c4ai-aya-expanse-32b` (128k ctx)
 - **Cohere**: `c4ai-aya-vision-32b` (128k ctx)
+
+### Deepseek Other
+
+_2 providers_
+
+- **OpenRouter**: `deepseek/deepseek-v4-flash:free` (128k ctx)
+- **YisamaAPI**: `deepseek-v4-pro` (1000k ctx)
 
 ### Gemini 2.5 Flash
 
@@ -291,23 +306,11 @@ _1 provider_
 
 - **Groq**: `allam-2-7b` (4k ctx)
 
-### Claude
-
-_1 provider_
-
-- **Vercel AI Gateway**: `anthropic/claude-sonnet-4.5` (200k ctx)
-
 ### Codestral
 
 _1 provider_
 
 - **Mistral La Plateforme**: `codestral-latest` (32k ctx)
-
-### Deepseek Other
-
-_1 provider_
-
-- **OpenRouter**: `deepseek/deepseek-v4-flash:free` (128k ctx)
 
 ### Groq Compound
 

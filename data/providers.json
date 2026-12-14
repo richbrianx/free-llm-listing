@@ -959,5 +959,59 @@
     "geo_blocked_countries": [],
     "openai_compatible": true,
     "tags": ["aggregator", "no-card", "free-credits"]
+  },
+  {
+    "id": "yisamaapi",
+    "name": "YisamaAPI",
+    "homepage": "https://api.yisama.asia/",
+    "signup_url": "https://api.yisama.asia/register",
+    "tagline": "Third-party gateway with US$1 in non-expiring signup credit and daily check-ins",
+    "free_tier": {
+      "type": "free_credits",
+      "credits_usd": 1,
+      "expires_days": null,
+      "requires_card": false,
+      "requires_kyc": null
+    },
+    "rate_limits": {
+      "rpm": null,
+      "rpd": null,
+      "tpm": null,
+      "tpd": null,
+      "notes": "The separate daily shared pool is site-wide, not a per-user quota."
+    },
+    "models": [
+      {
+        "id": "deepseek-v4-pro",
+        "context": 1000000,
+        "family": "deepseek",
+        "free": false
+      },
+      {
+        "id": "claude-fable-5-2",
+        "context": 1000000,
+        "family": "claude",
+        "free": false
+      },
+      {
+        "id": "claude-opus-5-5",
+        "context": 1000000,
+        "family": "claude",
+        "free": false
+      }
+    ],
+    "signup_steps": [
+      "Register with QQ at https://api.yisama.asia/register",
+      "Create an API key in the dashboard and select a group."
+    ],
+    "caveats": [
+      "Operator submission. These models are metered against available credit, not permanently free. The one-time US$1 credit never expires.",
+      "Context windows are upstream specifications, not measured gateway limits. Sources: https://platform.claude.com/docs/en/about-claude/models/overview and https://api-docs.deepseek.com/quick_start/pricing"
+    ],
+    "openai_compatible": true,
+    "tags": [
+      "aggregator",
+      "free-credits"
+    ]
   }
 ]

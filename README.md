@@ -2,7 +2,7 @@
 
 A curated, auto-updated directory of LLM API providers offering free tier access. Single source of truth: [`data/providers.json`](data/providers.json).
 
-**22** active providers · **131** free models · last updated **2026-05-22** UTC
+**23** active providers · **134** free models · last updated **2026-12-14** UTC
 
 → See [Model Coverage Matrix](docs/model-matrix.md) for cross-provider model lookup.
 
@@ -27,6 +27,7 @@ A curated, auto-updated directory of LLM API providers offering free tier access
   - [Scaleway Generative APIs](#scaleway-generative-apis)
   - [Together AI](#together-ai)
   - [Vercel AI Gateway](#vercel-ai-gateway)
+  - [YisamaAPI](#yisamaapi)
 - [Trial](#trial)
   - [AI21 Studio](#ai21-studio)
   - [Avian API](#avian-api)
@@ -565,6 +566,30 @@ _Unified AI gateway with $5/month free credits_
 **Caveats**
 - $5/month aggregate quota across providers
 - Routes through partner pricing
+
+### YisamaAPI
+
+_Third-party gateway with US$1 in non-expiring signup credit and daily check-ins_
+
+**Free Credits** · No card required · Free credits: $1 · OpenAI-compatible
+
+[Homepage](https://api.yisama.asia/) · [Signup](https://api.yisama.asia/register)
+
+**Rate Limits**
+- The separate daily shared pool is site-wide, not a per-user quota.
+
+**Models** (3)
+- `deepseek-v4-pro` (1000k context)
+- `claude-fable-5-2` (1000k context)
+- `claude-opus-5-5` (1000k context)
+
+**How to Sign Up**
+1. Register with QQ at https://api.yisama.asia/register
+2. Create an API key in the dashboard and select a group.
+
+**Caveats**
+- Operator submission. These models are metered against available credit, not permanently free. The one-time US$1 credit never expires.
+- Context windows are upstream specifications, not measured gateway limits. Sources: https://platform.claude.com/docs/en/about-claude/models/overview and https://api-docs.deepseek.com/quick_start/pricing
 
 ## Trial
 

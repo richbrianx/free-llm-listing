@@ -2,7 +2,7 @@
 
 Direktori penyedia API LLM yang menawarkan akses tier gratis, kurasi dan auto-update. Sumber data: [`data/providers.json`](data/providers.json).
 
-**22** provider aktif · **131** model gratis · update terakhir **2026-05-22** UTC
+**23** provider aktif · **134** model gratis · update terakhir **2026-12-14** UTC
 
 → Lihat [Matrix Cakupan Model](docs/model-matrix.md) untuk pencarian model lintas provider.
 
@@ -27,6 +27,7 @@ Direktori penyedia API LLM yang menawarkan akses tier gratis, kurasi dan auto-up
   - [Scaleway Generative APIs](#scaleway-generative-apis)
   - [Together AI](#together-ai)
   - [Vercel AI Gateway](#vercel-ai-gateway)
+  - [YisamaAPI](#yisamaapi)
 - [Trial](#trial)
   - [AI21 Studio](#ai21-studio)
   - [Avian API](#avian-api)
@@ -565,6 +566,30 @@ _Unified AI gateway with $5/month free credits_
 **Catatan Penting**
 - $5/month aggregate quota across providers
 - Routes through partner pricing
+
+### YisamaAPI
+
+_Third-party gateway with US$1 in non-expiring signup credit and daily check-ins_
+
+**Kredit Gratis** · Tidak butuh kartu · Kredit gratis: $1 · Kompatibel OpenAI
+
+[Beranda](https://api.yisama.asia/) · [Signup](https://api.yisama.asia/register)
+
+**Batas Rate**
+- The separate daily shared pool is site-wide, not a per-user quota.
+
+**Model** (3)
+- `deepseek-v4-pro` (1000k konteks)
+- `claude-fable-5-2` (1000k konteks)
+- `claude-opus-5-5` (1000k konteks)
+
+**Cara Daftar**
+1. Register with QQ at https://api.yisama.asia/register
+2. Create an API key in the dashboard and select a group.
+
+**Catatan Penting**
+- Operator submission. These models are metered against available credit, not permanently free. The one-time US$1 credit never expires.
+- Context windows are upstream specifications, not measured gateway limits. Sources: https://platform.claude.com/docs/en/about-claude/models/overview and https://api-docs.deepseek.com/quick_start/pricing
 
 ## Trial
 
